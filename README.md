@@ -3,7 +3,7 @@
 > 一个面向教师的、接入大模型的学生成绩管理系统。用自然语言就能管理成绩，四门课程加权评测、自动排名、可视化统计、Excel 导入导出，一键生成 AI 学情建议。
 
 <p align="center">
-  <a href="https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R" target="_blank">
+  <a href="https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R&shareId=fb19a6c3e20a40e089e06a0fb8e8706e" target="_blank">
     <strong>▶ 点击在线体验成品（教师端）</strong>
   </a>
 </p>
@@ -105,5 +105,5 @@ AI 助手采用「大模型理解 + 本地白名单执行」的双层架构：�
 ---
 
 <div align="center">
-  <a href="https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R" target="_blank">在线演示地址</a>
+  <a href="https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R&shareId=fb19a6c3e20a40e089e06a0fb8e8706e" target="_blank">在线演示地址</a>
 </div>
