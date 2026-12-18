@@ -8,7 +8,7 @@
   </a>
 </p>
 
-**在线演示地址：** https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R
+**在线演示地址：** https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R&shareId=fb19a6c3e20a40e089e06a0fb8e8706e
 
 ---
 
