@@ -36,7 +36,7 @@
 
 ### 方式一：在线体验（推荐）
 
-直接访问 [在线演示地址](https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R)，无需安装，AI 功能最完整。
+直接访问 [在线演示地址](https://student-grade-system-75520.app.workbuddy.host/?sharecode=NS2F2US76R&shareId=fb19a6c3e20a40e089e06a0fb8e8706e)，无需安装，AI 功能最完整。
 
 ### 方式二：本地打开网页
 
